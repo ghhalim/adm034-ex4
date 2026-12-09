@@ -271,6 +271,9 @@ jobs:
     needs: test_car
     runs-on: ubuntu-latest
     steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        
       - name: Download car artifact
         uses: actions/download-artifact@v7
         with:
@@ -304,6 +307,9 @@ jobs:
     needs: test_motorbike
     runs-on: ubuntu-latest
     steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        
       - name: Download motorbike artifact
         uses: actions/download-artifact@v7
         with:
@@ -337,6 +343,9 @@ jobs:
     needs: test_truck
     runs-on: ubuntu-latest
     steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        
       - name: Download truck artifact
         uses: actions/download-artifact@v7
         with:
